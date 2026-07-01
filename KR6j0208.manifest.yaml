@@ -1,0 +1,53 @@
+canonical_identifier: bkk:krp/KR6j0208/v1
+canonical_location: https://kanripo.org/bkk/KR6j0208/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 佛說阿難陀目佉尼呵離陀隣尼經
+  identifiers:
+    alt_id:
+    - T19n1015
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n1015.xml
+    old_id: T19n1015
+  edition:
+    short: bkk
+editions:
+- short: 宋
+  label: 宋
+  source_xml_id: wit3
+- short: 元
+  label: 元
+  source_xml_id: wit1
+- short: 明
+  label: 明
+  source_xml_id: wit2
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0208_000.yaml, hash: 'sha256:f0771292ad8e2f81c710cf36292ad792b81c93f35c15c6ce2d641640e8e634f2'}
+  - {seq: 1, filename: KR6j0208_001.yaml, hash: 'sha256:e901b4c474de8e2d5de1c031a8c01902833928f1902120a047c3def7a990fba1'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0208_001.markers.yaml, hash: 'sha256:2b641d7d9452b0767760d07000d6b573213d97bbdf46c28959ed82817a62a266'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0208_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 4178
+  label: '佛說阿難陀目佉尼呵離陀隣尼
+
+    經'
+  type: juan
+  level: 1
+hash: sha256:691a61d3a31153cb30d7f62efd5fc0a88a5b4234f89e16b17249980e9d99aacd
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

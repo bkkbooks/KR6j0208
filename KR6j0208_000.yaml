@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0208/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 佛說阿難陀目佉尼呵離陀隣尼經
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T19/T19n1015.xml
+    old_id: T19n1015
+hash: sha256:f0771292ad8e2f81c710cf36292ad792b81c93f35c15c6ce2d641640e8e634f2
