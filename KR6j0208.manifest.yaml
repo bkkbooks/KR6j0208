@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0208/v1
 canonical_location: https://kanripo.org/bkk/KR6j0208/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 佛說阿難陀目佉尼呵離陀隣尼經
   identifiers:
@@ -31,10 +31,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0208_000.yaml, hash: 'sha256:f0771292ad8e2f81c710cf36292ad792b81c93f35c15c6ce2d641640e8e634f2'}
-  - {seq: 1, filename: KR6j0208_001.yaml, hash: 'sha256:25e684f7239975d38ce6ff8a2623a39efafdb009e5eb0d252b6c25cc748705e6'}
+  - {seq: 1, filename: KR6j0208_001.yaml, hash: 'sha256:4ebf34d0ba7e7ba5d43f11cba0ee03317080bd4d0c5b0144d87312e8a1520f3a'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0208_000.markers.yaml, hash: 'sha256:3677bef7aac21f4432fd1e924d7cdfea84468b3fc9c89475b2e3a3c3254e5c60'}
-  - {seq: 1, role: markers, filename: assets/KR6j0208_001.markers.yaml, hash: 'sha256:4c23524b7c8ce99e01f87cf646532d5205873986ad72821bd4102e3e67a08055'}
+  - {seq: 1, role: markers, filename: assets/KR6j0208_001.markers.yaml, hash: 'sha256:5593a09ce7a2128180bc87a6ac6754311cd08d045880769e73a37b749c7ba24c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -48,4 +48,7 @@ table_of_contents:
     經'
   type: juan
   level: 1
-hash: sha256:8c9dd13d89cfa1eb289a96d49cd93f29b4cedce864298264ae00eaa58bb95465
+hash: sha256:18511262d559f0cd737027e0e1298c87030d5b621f738a333f95283d45ae41c9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
